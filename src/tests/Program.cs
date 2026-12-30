@@ -82,6 +82,8 @@ class Program
     static async Task Test()
     {
         var blank=new MainWindow(PathFor("empty.json")){WindowStartupLocation=WindowStartupLocation.Manual,Left=-26000,Top=-26000,ShowInTaskbar=false,ShowActivated=false};
+        blank.PreviewTextInput+=(_,e)=>e.Handled=true;
+        blank.PreviewKeyDown+=(_,e)=>e.Handled=true;
         blank.Show();
         await Task.Delay(300);
         Check(Locale.Detect(new System.Globalization.CultureInfo("zh-TW"))=="zh-Hant" &&
@@ -166,6 +168,8 @@ class Program
         var duplicate=await Task.Run(()=>new Copier(client,_=>{},token).Run(new(false,["/요약.txt"],PathFor("받기"))));
         Check(duplicate.Renamed==1 && Same("입력/요약.txt","받기/요약 (2).txt"),"local collision");
         var loaded=new MainWindow(PathFor("fixture.json")){WindowStartupLocation=WindowStartupLocation.Manual,Left=-26000,Top=-26000,ShowInTaskbar=false,ShowActivated=false};
+        loaded.PreviewTextInput+=(_,e)=>e.Handled=true;
+        loaded.PreviewKeyDown+=(_,e)=>e.Handled=true;
         loaded.Show();await Task.Delay(200);
         T Find<T>(string name) where T:FrameworkElement => (T)loaded.FindName(name);
         Find<TextBox>("Host").Text=p.Host;
@@ -175,6 +179,7 @@ class Program
         Find<CheckBox>("Bookmark").IsChecked=true;
         Find<TextBox>("Alias").Text="로컬 테스트";
         await Task.Delay(100);Shot(loaded,"favorite");
+        Check(Find<TextBox>("Host").Text=="127.0.0.1" && Find<TextBox>("Port").Text==port.ToString(), "isolated loopback endpoint");
         Find<Button>("Connect").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
         for(int i=0;i<100 && Find<Grid>("Browser").Visibility!=Visibility.Visible;i++) await Task.Delay(100);
         Check(Find<Grid>("Browser").Visibility==Visibility.Visible,"UI connection "+Find<TextBlock>("LoginError").Text);

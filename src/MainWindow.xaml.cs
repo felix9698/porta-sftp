@@ -40,7 +40,7 @@ public partial class MainWindow : Window
         }
         SetLanguage(settings.Language,false);
         ShowFavorites();
-        Loaded += (_,_) => Host.Focus();
+        Loaded += (_,_) => { if (ShowActivated && IsActive) Host.Focus(); };
     }
 
     void Minimize(object sender, RoutedEventArgs e) => WindowState=WindowState.Minimized;
