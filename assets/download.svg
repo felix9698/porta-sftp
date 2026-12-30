@@ -1,0 +1,8 @@
+<svg width="368" height="74" viewBox="0 0 368 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Download Porta.exe for Windows x64">
+ <defs><linearGradient id="brand" x2="1" y2=".6"><stop stop-color="#635EF6"/><stop offset="1" stop-color="#3C42D6"/></linearGradient></defs>
+ <rect x="2" y="2" width="364" height="70" rx="15" fill="url(#brand)"/>
+ <path d="M40 21v22m-9-9 9 9 9-9M25 44v6a3 3 0 0 0 3 3h24a3 3 0 0 0 3-3v-6" stroke="#A0FFEA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <g font-family="Segoe UI,Arial,sans-serif" fill="#fff"><text x="73" y="33" font-size="20" font-weight="700">Download Porta.exe</text>
+ <text x="74" y="54" fill="#ECECFF" font-size="14">Windows x64   ·   No installer</text></g>
+ <path d="M306 36h26m-10-10 10 10-10 10" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

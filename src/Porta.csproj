@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <AssemblyName>Porta</AssemblyName>
+    <Product>Porta</Product>
+    <Description>Porta • SFTP File Transfer</Description>
+    <ApplicationIcon>Porta.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SSH.NET" Version="2026.0.1" />
+    <Compile Remove="tests\**" />
+    <Resource Include="Porta.ico" />
+    <EmbeddedResource Include="Locales\*.json" WithCulture="false" LogicalName="Porta.Locales.%(Filename).json" />
+    <EmbeddedResource Include="..\LICENSE" LogicalName="Porta.License" />
+    <EmbeddedResource Include="ThirdPartyNotices.txt" LogicalName="Porta.Notices" />
+  </ItemGroup>
+</Project>
