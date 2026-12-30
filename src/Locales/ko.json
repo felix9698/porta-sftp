@@ -150,5 +150,7 @@
   "CaseConflict": "대소문자만 다른 파일은 다운로드 버튼으로 저장하세요.",
   "Ended": "전송이 종료되었습니다.",
   "RemoteChanged": "원격 파일의 크기가 바뀌었습니다.",
-  "WriteError": "쓰기 실패"
+  "WriteError": "쓰기 실패",
+  "Language": "언어",
+  "UseWindows": "Windows 표시 언어 사용"
 }

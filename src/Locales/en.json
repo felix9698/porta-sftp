@@ -150,5 +150,7 @@
   "CaseConflict": "Names differ only by case. Use Download.",
   "Ended": "Transfer ended.",
   "RemoteChanged": "Remote file size changed.",
-  "WriteError": "Write failed."
+  "WriteError": "Write failed.",
+  "Language": "Language",
+  "UseWindows": "Use Windows display language"
 }

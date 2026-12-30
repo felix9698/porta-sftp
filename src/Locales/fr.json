@@ -150,5 +150,7 @@
   "CaseConflict": "Noms identiques à la casse près. Utilisez Télécharger.",
   "Ended": "Transfert terminé.",
   "RemoteChanged": "Taille du fichier distant modifiée.",
-  "WriteError": "Erreur d’écriture"
+  "WriteError": "Erreur d’écriture",
+  "Language": "Langue",
+  "UseWindows": "Utiliser la langue de Windows"
 }

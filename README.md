@@ -48,7 +48,7 @@ Choose **Add to favorites** and give the computer a nickname. Saving the passwor
 **Queue another batch** with Upload or Download. The bottom bar shows progress, speed and an estimated time remaining for longer transfers. Cancel stops the current batch and clears the queue. Completed files stay in place.
 
 > [!TIP]
-> Use the globe menu to switch languages without disconnecting. Porta remembers your choice on this Windows account.
+> Use the globe menu to switch languages without disconnecting. Porta remembers your choice on this Windows account. Choose **Use Windows display language** to follow Windows again.
 
 ## Shortcuts
 

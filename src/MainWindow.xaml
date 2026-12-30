@@ -26,7 +26,7 @@
      <TextBlock Text="{Binding [Tagline],Source={x:Static local:Locale.Current}}" Style="{StaticResource Note}"/>
     </StackPanel>
     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" WindowChrome.IsHitTestVisibleInChrome="True">
-     <Button Style="{StaticResource Quiet}" Name="LanguageButton" Click="OpenLanguages" Margin="0,0,9,0" ToolTip="Language / 언어" AutomationProperties.Name="Language">
+     <Button Style="{StaticResource Quiet}" Name="LanguageButton" Click="OpenLanguages" Margin="0,0,9,0" ToolTip="{Binding [Language],Source={x:Static local:Locale.Current}}" AutomationProperties.Name="{Binding [Language],Source={x:Static local:Locale.Current}}">
       <StackPanel Orientation="Horizontal">
        <TextBlock Style="{StaticResource Icon}" Text="&#xE774;" FontSize="15" Foreground="#535BE6"/>
        <TextBlock Name="LanguageLabel" Margin="8,0" FontSize="13" VerticalAlignment="Center"/>

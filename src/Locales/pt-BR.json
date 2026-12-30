@@ -150,5 +150,7 @@
   "CaseConflict": "Os nomes diferem só em maiúsculas. Use Baixar.",
   "Ended": "Transferência encerrada.",
   "RemoteChanged": "O tamanho do arquivo remoto mudou.",
-  "WriteError": "Erro de gravação"
+  "WriteError": "Erro de gravação",
+  "Language": "Idioma",
+  "UseWindows": "Usar o idioma do Windows"
 }

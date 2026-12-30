@@ -15,7 +15,7 @@
     <Product>Porta</Product>
     <Description>Porta • SFTP File Transfer</Description>
     <ApplicationIcon>Porta.ico</ApplicationIcon>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>

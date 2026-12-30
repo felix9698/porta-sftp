@@ -150,5 +150,7 @@
   "CaseConflict": "大文字と小文字だけが異なる場合はダウンロードを使います。",
   "Ended": "転送が終了しました。",
   "RemoteChanged": "リモートファイルのサイズが変わりました。",
-  "WriteError": "書き込み失敗"
+  "WriteError": "書き込み失敗",
+  "Language": "言語",
+  "UseWindows": "Windows の表示言語を使用"
 }

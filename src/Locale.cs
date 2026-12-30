@@ -58,9 +58,14 @@ public partial class MainWindow
         Language=XmlLanguage.GetLanguage(code);
         LanguageLabel.Text=Locale.Choices[code];
         var menu=new ContextMenu { PlacementTarget=LanguageButton, Placement=PlacementMode.Bottom, MinWidth=182 };
+        bool followWindows=choice==null || !Locale.Choices.ContainsKey(choice);
+        var automatic=new MenuItem { Header=T("UseWindows"), Tag="system", IsChecked=followWindows, Padding=new Thickness(10,6,14,6) };
+        automatic.Click+=(_,_)=>SetLanguage(null,true);
+        menu.Items.Add(automatic);
+        menu.Items.Add(new Separator());
         foreach(var lang in Locale.Choices)
         {
-            var item=new MenuItem { Header=lang.Value, Tag=lang.Key, IsChecked=lang.Key==code, Padding=new Thickness(10,6,14,6) };
+            var item=new MenuItem { Header=lang.Value, Tag=lang.Key, IsChecked=!followWindows && lang.Key==code, Padding=new Thickness(10,6,14,6) };
             item.Click+=(_,_)=>SetLanguage(lang.Key,true);
             menu.Items.Add(item);
         }
@@ -69,7 +74,7 @@ public partial class MainWindow
         ConnectLabel.Text=T(connecting==null ? "Connect" : "Connecting");
         if(save)
         {
-            Save(x=>x.Language=code);
+            Save(x=>x.Language=followWindows ? null : code);
             if(writable) LoginMessage("");
             if(client!=null)
             {

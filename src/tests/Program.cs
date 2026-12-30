@@ -75,7 +75,7 @@ class Program
     static void ChooseLanguage(MainWindow window, string code)
     {
         var menu=((Button)window.FindName("LanguageButton")).ContextMenu;
-        var choice=menu.Items.Cast<MenuItem>().Single(i=>(string)i.Tag==code);
+        var choice=menu.Items.OfType<MenuItem>().Single(i=>(string)i.Tag==code);
         choice.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
     }
 
@@ -97,6 +97,11 @@ class Program
                  && Settings.Load(PathFor("empty.json")).Language==code,"login language "+code);
             Shot(blank,"login-"+code);
         }
+        ChooseLanguage(blank,"system");
+        await Task.Delay(80);
+        Check(Settings.Load(PathFor("empty.json")).Language==null &&
+              Locale.Current.Code==Locale.Detect(System.Globalization.CultureInfo.CurrentUICulture),
+              "return to Windows display language");
         ChooseLanguage(blank,"ko");
         await Task.Delay(70);
         Shot(blank,"login");blank.Close();
@@ -195,6 +200,10 @@ class Program
                 && grid.Items.Count==data.Count-1 && Find<TextBlock>("StateText").Text==Locale.T("Connected"),"live language "+code);
             Shot(loaded,"files-"+code);
         }
+        ChooseLanguage(loaded,"system");
+        await Task.Delay(60);
+        Check(Settings.Load(PathFor("fixture.json")).Language==null && grid.SelectedIndex==0,
+              "follow Windows without losing selection");
         ChooseLanguage(loaded,"ko");
         Find<TextBox>("Filter").Text="요약";
         Check(grid.Items.Count==2,"search");

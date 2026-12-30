@@ -150,5 +150,7 @@
   "CaseConflict": "檔名僅大小寫不同。請用下載按鈕。",
   "Ended": "傳輸已結束。",
   "RemoteChanged": "遠端檔案大小改變。",
-  "WriteError": "寫入失敗"
+  "WriteError": "寫入失敗",
+  "Language": "語言",
+  "UseWindows": "使用 Windows 顯示語言"
 }

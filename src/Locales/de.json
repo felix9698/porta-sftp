@@ -150,5 +150,7 @@
   "CaseConflict": "Nur Groß-/Kleinschreibung verschieden. Herunterladen wählen.",
   "Ended": "Transfer beendet.",
   "RemoteChanged": "Größe der entfernten Datei geändert.",
-  "WriteError": "Schreibfehler"
+  "WriteError": "Schreibfehler",
+  "Language": "Sprache",
+  "UseWindows": "Windows-Anzeigesprache verwenden"
 }
